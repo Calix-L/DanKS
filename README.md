@@ -23,6 +23,7 @@
 
 <p align="center">
   <a href="https://calixlin.com/CardKS/"><strong>Play online ↗</strong></a> ·
+  <a href="https://arxiv.org/abs/2612.18124"><strong>CardKS paper (arXiv)</strong></a> ·
   <a href="#how-danks-thinks">Architecture</a> ·
   <a href="#ksplay-guandan-service">Web services</a> ·
   <a href="#human-guandan-data">Dataset</a> ·

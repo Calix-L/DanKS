@@ -23,6 +23,7 @@
 
 <p align="center">
   <a href="https://calixlin.com/CardKS/"><strong>在线体验 ↗</strong></a> ·
+  <a href="https://arxiv.org/abs/2612.18124"><strong>CardKS 论文（arXiv）</strong></a> ·
   <a href="#danks-如何思考">技术架构</a> ·
   <a href="#ksplay-guandan-service">网页服务</a> ·
   <a href="#人类掼蛋数据">数据集</a> ·
