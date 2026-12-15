@@ -11,6 +11,11 @@
 <h1 align="center">DanKS: State-of-the-art GuanDan AI</h1>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.18124"><img src="https://img.shields.io/badge/arXiv-2612.18124-B31B1B?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="CardKS paper: arXiv 2612.18124"></a><br>
+  <a href="https://arxiv.org/abs/2612.18124"><strong>Read the paper</strong></a> · <a href="https://arxiv.org/pdf/2612.18124">PDF</a>
+</p>
+
+<p align="center">
   <strong>Three complete generations of code</strong><br>
   PPO learning · V3Pro decision refinement · Two generations of KSPlay GuanDan Service
 </p>
@@ -23,7 +28,6 @@
 
 <p align="center">
   <a href="https://calixlin.com/CardKS/"><strong>Play online ↗</strong></a> ·
-  <a href="https://arxiv.org/abs/2612.18124"><strong>CardKS paper (arXiv)</strong></a> ·
   <a href="#how-danks-thinks">Architecture</a> ·
   <a href="#ksplay-guandan-service">Web services</a> ·
   <a href="#human-guandan-data">Dataset</a> ·

@@ -11,6 +11,11 @@
 <h1 align="center">DanKS：SOTA 级掼蛋智能体</h1>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.18124"><img src="https://img.shields.io/badge/arXiv-2612.18124-B31B1B?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="CardKS 论文：arXiv 2612.18124"></a><br>
+  <a href="https://arxiv.org/abs/2612.18124"><strong>阅读论文</strong></a> · <a href="https://arxiv.org/pdf/2612.18124">PDF</a>
+</p>
+
+<p align="center">
   <strong>完整开放三代技术路线</strong><br>
   PPO 策略学习 · V3Pro 决策增强 · 两代 KSPlay GuanDan Service
 </p>
@@ -23,7 +28,6 @@
 
 <p align="center">
   <a href="https://calixlin.com/CardKS/"><strong>在线体验 ↗</strong></a> ·
-  <a href="https://arxiv.org/abs/2612.18124"><strong>CardKS 论文（arXiv）</strong></a> ·
   <a href="#danks-如何思考">技术架构</a> ·
   <a href="#ksplay-guandan-service">网页服务</a> ·
   <a href="#人类掼蛋数据">数据集</a> ·
